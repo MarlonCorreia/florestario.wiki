@@ -1,4 +1,4 @@
-## authors
+## articles
 
 This route has all the CRUD methods for the article model. All the write the methods for this route requires and token authentication, check the [account](https://github.com/MarlonCorreia/florestario/wiki/account) route to learn more. The read methods are available but they had some restrictions.
 
