@@ -81,7 +81,7 @@ Returns the article information for the **article_id** provided in the request.
 }
 ```
 
-## **POST `/api/articles`**
+## **POST `/api/articles/`**
 Creates a new article, the **author** field must be and integer being and existing **author_id**
 
 ## **PUT `/api/articles/<article_id>`**
